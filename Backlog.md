@@ -6,6 +6,7 @@
 * XML output for easy parsing/movement of information.
 * Display rule set in html
 * Handle tagged/multiple example tables.
+* Alternating highlighting for step definition objects in html output.
 
 ## Rules
 ###Feature and Scenario
