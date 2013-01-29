@@ -4,4 +4,4 @@ Welcome to the cuke_sniffer wiki!
 * [[List of Contributors|contributors]]
 * [[List of Currently Implemented Rules|rules list]]
 * [[Future Enhancements|backlog]]
-* [[Patch Notes|patch_notes]]
+* [[Patch Notes|Patch-notes]]
