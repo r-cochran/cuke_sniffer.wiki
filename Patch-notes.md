@@ -4,4 +4,6 @@
 * Implemented ability to name the html output when ran from command line.
 * Added threshold system to determine acceptable/unacceptable cucumber objects.
 * Updating markup to be more user friendly as well as include more information (Scenario, Threshold).
+* Fixed issue with scenarios not including steps that followed inline tables.
+* Fixed issue where inline code nested steps were not being parsed as nested steps and resulted in them being inaccurately labeled as a dead step.
 
