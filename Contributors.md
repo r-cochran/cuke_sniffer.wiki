@@ -1,4 +1,6 @@
-Originating Author:  Robert Cochran (r-cochran)
+Originating Author:  Robert Cochran 
+GitHub: [r-cochran](https://github.com/r-cochran)
+Twitter: [@cochrarj](https://twitter.com/cochrarj)
 
 Contributing Authors: Chris Vaughn (vaughncm), Robert Anderson (bobthesatyr)
 
