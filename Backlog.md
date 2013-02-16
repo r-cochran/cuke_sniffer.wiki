@@ -1,7 +1,7 @@
 ## Features
 * Custom rules passed and executed.
 * Displaying parameter usage in step definitions. ex. The name Bob is passed 30 times. The name Jim is passed 1 time.
-* Threshold Acceptance with charts. Designate what an acceptable score would be for your team and see a breakdown of your project. 30% of Features are Acceptable. 70% of Features are not Acceptable. 
+* Big Visible charts for information delivery. 
 * Color highlighting of sections to reflect its comparison to the acceptance threshold.
 * XML output for easy parsing/movement of information.
 * Display rule set in html
