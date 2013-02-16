@@ -7,4 +7,6 @@
 * Fixed issue with scenarios not including steps that followed inline tables.
 * Fixed issue where inline code nested steps were not being parsed as nested steps and resulted in them being inaccurately labeled as a dead step.
 * Changed Dead Steps display to be sorted by location.
+* Removed the ability for multiple rules to be fired against a commented scenario line.
+* Removed display of all step call locations in the case of step definitions without parameters.
 
