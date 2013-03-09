@@ -1,3 +1,8 @@
+## 0.0.3
+* Added warning level rule for empty feature files.
+* Fixed issue where an empty feature file would throw a parsing exception.
+* Fixed issue where steps only used in backgrounds were not being cataloged and resulting in them being labeled as a dead step.
+
 ## 0.0.2
 * All files with step definitions will be parse regardless of casing/naming convention. Previously expected the convention of '*steps.rb'.
 * Removed graphical issue with highlighting with step definitions in html output.
@@ -9,4 +14,3 @@
 * Changed Dead Steps display to be sorted by location.
 * Removed the ability for multiple rules to be fired against a commented scenario line.
 * Removed display of all step call locations in the case of step definitions without parameters.
-
