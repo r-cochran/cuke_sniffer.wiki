@@ -27,7 +27,6 @@
 * One word Scenario description.
 
 ###Step Definition Only
-* Nested steps that go 2+ layers deep.
 * Unused step definition parameters.
 * Lines of code.
 
@@ -37,3 +36,4 @@
 * Number of Step Definition Files.
 * Identical Backgrounds across features.
 * Folder structure
+* Nested steps that go 2+ layers deep.
