@@ -21,7 +21,6 @@
 * Unimplemented steps.
 * Unused inline table variables.
 * Verifying more than one end case.
-* Multiple Given/When/Then's.
 * Scenario with the same name as the feature.
 * Number use in step.
 * One word Scenario description.
