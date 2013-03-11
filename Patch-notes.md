@@ -1,4 +1,5 @@
 ## 0.0.3
+* Added error level rule for 1 word scenario steps.
 * Added the ability to output results in xml format for both command line and in scripts. Updated help text for command line.
 * Added warning level rule for empty feature files.
 * Fixed issue where an empty feature file would throw a parsing exception.
