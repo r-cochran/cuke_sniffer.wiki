@@ -24,7 +24,6 @@
 * Multiple Given/When/Then's.
 * Scenario with the same name as the feature.
 * Number use in step.
-* One word step.
 * One word Scenario description.
 
 ###Step Definition Only
