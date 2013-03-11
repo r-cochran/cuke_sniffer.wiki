@@ -28,7 +28,6 @@
 ###Step Definition Only
 * Nested steps that go 2+ layers deep.
 * Unused step definition parameters.
-* Lazy debugging. Puts/Print/P statements in code.
 * Lines of code.
 
 ###Project Only
