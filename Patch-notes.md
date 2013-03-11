@@ -1,4 +1,6 @@
 ## 0.0.3
+* Added warning level rule for lazy debugging practices through printing to the console.
+* Added warning level rule for multiple uses of Given/When/Then in a scenario.
 * Added error level rule for 1 word scenario steps.
 * Added the ability to output results in xml format for both command line and in scripts. Updated help text for command line.
 * Added warning level rule for empty feature files.
