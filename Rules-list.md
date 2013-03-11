@@ -9,6 +9,7 @@
 2. Feature has a background with one scenario.
 3. Feature with no scenarios.
 4. Feature with too many scenarios.
+5. Feature with no content.
 
 ##Scenario Only
 1. Scenario with too many steps.
@@ -23,6 +24,7 @@
 10. Scenario Outline with too many examples.
 11. Date used.
 12. No steps in Scenario.
+13. Step with one word.
 
 ##Step Definition Only
 1. No code in Step Definition.
