@@ -25,6 +25,7 @@
 11. Date used.
 12. No steps in Scenario.
 13. Step with one word.
+14. Multiple use of Given/When/Then.
 
 ##Step Definition Only
 1. No code in Step Definition.
