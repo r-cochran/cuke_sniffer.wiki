@@ -33,6 +33,7 @@
 3. Nested step call.
 4. Recursive nested step call.
 5. Commented code in Step Definition.
+6. Lazy debugging through print out to the console.
 
 
 
