@@ -7,6 +7,7 @@
 * Display rule set in html
 * Handle tagged/multiple example tables.
 * Alternating highlighting for step definition objects in html output.
+* Hudson/Jenkins plugin to display results and trending (goal state).
 
 ## Rules
 ###Feature and Scenario
