@@ -1,7 +1,7 @@
 ## Features and Scenarios
 1. Feature/Scenario has too many tags.
 2. Feature/Scenario has no description.
-3. Feature/Scenario has numbers in the description.``
+3. Feature/Scenario has numbers in the description.
 4. Feature/Scenario has a long description.
 
 ## Feature Only
