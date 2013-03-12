@@ -3,7 +3,6 @@
 * Displaying parameter usage in step definitions. ex. The name Bob is passed 30 times. The name Jim is passed 1 time.
 * Big Visible charts for information delivery. 
 * Color highlighting of sections to reflect its comparison to the acceptance threshold.
-* XML output for easy parsing/movement of information.
 * Display rule set in html
 * Handle tagged/multiple example tables.
 * Alternating highlighting for step definition objects in html output.
