@@ -1,4 +1,10 @@
 ## 0.0.3
+* Unified the rule hashes in RulesConfig for easier user manipulation. Added explanation to readme on how.
+* Relaxed the rigidness of the nested step definition regular expressions, specifically around string literals and treating steps as a method call.
+    + steps("And my step")
+    + steps %{And my step}
+    + steps %q{And my step}
+    + steps %Q{And my step}
 * Added ability to output cuke_sniffer data to xml. New method on CLI object of output_xml(optional_name). For command line use cuke_sniffer -o(or --out) xml <optional_name>.
 * Dead steps no longer display in the Step Definitions section in the html output.
 * Improved user experience for dead steps in html output. Now displayed in the below format:
