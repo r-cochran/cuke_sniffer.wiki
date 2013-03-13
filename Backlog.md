@@ -1,5 +1,4 @@
 ## Features
-* Unify rules hashes for easier rule updating by user.
 * Custom rules passed and executed.
 * Displaying parameter usage in step definitions. ex. The name Bob is passed 30 times. The name Jim is passed 1 time.
 * Big Visible charts for information delivery. 
