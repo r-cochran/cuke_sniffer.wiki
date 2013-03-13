@@ -15,7 +15,7 @@
 * Commas in description
 
 ###Feature Only
-
+* Tag appears on all scenarios.
 
 ###Scenario Only
 * Unimplemented steps.
@@ -24,6 +24,7 @@
 * Scenario with the same name as the feature.
 * Number use in step.
 * One word Scenario description.
+* Scenario duplicates Feature tag: {tag list}.
 
 ###Step Definition Only
 * Unused step definition parameters.
