@@ -1,4 +1,9 @@
 ## 0.0.3
+* Added warning level rule for pending step definitions.
+* Added information level rule for todos step definitions.
+* Added information level rule for each sleep less than 2 seconds appearing in a step definition.
+* Added warning level rule for each sleep greater than 2 seconds appearing in a step definition.
+* Fixed issues around interpolated string use with nested steps. See issues #11 and #12.
 * Unified the rule hashes in RulesConfig for easier user manipulation. Added explanation to readme on how.
 * Relaxed the rigidness of the nested step definition regular expressions, specifically around string literals and treating steps as a method call.
     + steps("And my step")
