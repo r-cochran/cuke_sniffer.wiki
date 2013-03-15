@@ -13,9 +13,11 @@
 * Added ability to output cuke_sniffer data to xml. New method on CLI object of output_xml(optional_name). For command line use cuke_sniffer -o(or --out) xml <optional_name>.
 * Dead steps no longer display in the Step Definitions section in the html output.
 * Improved user experience for dead steps in html output. Now displayed in the below format:
+
     file_path/file_name
-         1 - /my regex/
-         5 - /my other regex/
+
+        1 - /my regex/
+        5 - /my other regex/
 * Added warning level rule for lazy debugging practices through printing to the console.
 * Added warning level rule for multiple uses of Given/When/Then in a scenario.
 * Added error level rule for 1 word scenario steps.
