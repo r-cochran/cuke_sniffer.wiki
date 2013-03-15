@@ -19,7 +19,7 @@
 * Added warning level rule for lazy debugging practices through printing to the console.
 * Added warning level rule for multiple uses of Given/When/Then in a scenario.
 * Added error level rule for 1 word scenario steps.
-* Added the ability to output results in xml format for both command line and in scripts. Updated help text for command line.
+* Added the ability to output results in xml format for both command line and in scripts. Updated help text for command line. New dependency introduced, ROXML.
 * Added warning level rule for empty feature files.
 * Fixed issue where an empty feature file would throw a parsing exception.
 * Fixed issue where steps only used in backgrounds were not being cataloged and resulting in them being labeled as a dead step.
