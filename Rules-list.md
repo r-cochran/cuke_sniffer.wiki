@@ -34,6 +34,10 @@
 4. Recursive nested step call.
 5. Commented code in Step Definition.
 6. Lazy debugging through print out to the console.
+7. Todo found. Resolve it.
+8. Large sleeps used. Use a wait_until like method.
+9. Small sleeps used. Use a wait_until like method.
+10. Pending step definition. Implement or remove.
 
 
 
