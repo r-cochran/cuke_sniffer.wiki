@@ -3,3 +3,8 @@ Cucumber is a tool that has so many interpretations and is abstract enough that 
 And so it begins, an epic tale of our gem.  Well, maybe not that epic.
 
 The first implementation of this project was the exclusive removal of unused step definitions. It was effective, but ugly and limited in its scope. After the inclusion of the other bearded man-children ("Contributors") we were able to refocus our direction to the general analysis of cukes with a sprinkling of cleanup utilities.
+
+Version: Pulls for version: Total
+0.0.1 : 200 : 200
+0.0.2 : 300 : 514
+0.0.3 :     :
