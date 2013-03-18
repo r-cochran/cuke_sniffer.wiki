@@ -7,6 +7,7 @@
 * Handle tagged/multiple example tables.
 * Alternating highlighting for step definition objects in html output.
 * Hudson/Jenkins plugin to display results and trending (goal state).
+* Handling of hooks. Rules around integrating Before/After hooks. Removing dead hooks. Suggestions of rescue blocks in hooks.
 
 ## Rules
 ###Feature and Scenario
