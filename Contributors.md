@@ -4,4 +4,4 @@ Originating Author:  Robert Cochran
 
 Contributing Authors: Chris Vaughn (vaughncm), Robert Anderson (bobthesatyr)
 
-Part Time Contributors: Mitch Presar (mpresar4), Jason Patterson
+Part Time Contributors: Jason Patterson
