@@ -1,5 +1,7 @@
 ## 0.0.4
-* Descoped several rules from firing against Backgrounds.
+* Added warning level rule for Scenario having the same tag as its Feature.
+* Added warning level rule for all Scenarios in a Feature having the same tag.
+* Removed several rules from firing against Backgrounds.
 * Fixed issue where nested step definitions called with the "step" method was not being recognized
 * Fixed issue where commented nested step calls were throwing an exception that prevented cuke_sniffer from completing.
 * Fixed issue where step definitions that were called by steps that were built as a by product of scenario outlines and only ever accessed this way were being declared dead steps. See issue #18 for more details.
