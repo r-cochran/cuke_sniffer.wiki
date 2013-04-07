@@ -10,6 +10,7 @@
 3. Feature with no scenarios.
 4. Feature with too many scenarios.
 5. Feature with no content.
+6. Tag appears on all scenarios: <tag>
 
 ##Scenario Only
 1. Scenario with too many steps.
@@ -26,6 +27,7 @@
 12. No steps in Scenario.
 13. Step with one word.
 14. Multiple use of Given/When/Then.
+15. Same tag appears on Feature: <tag>
 
 ##Step Definition Only
 1. No code in Step Definition.
@@ -38,6 +40,5 @@
 8. Large sleeps used. Use a wait_until like method.
 9. Small sleeps used. Use a wait_until like method.
 10. Pending step definition. Implement or remove.
-
 
 
