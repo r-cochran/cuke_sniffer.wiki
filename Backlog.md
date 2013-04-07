@@ -26,6 +26,7 @@
 * Number use in step.
 * One word Scenario description.
 * Scenario duplicates Feature tag: {tag list}.
+* Backgrounds cannot have tags (fatal)
 
 ###Step Definition Only
 * Unused step definition parameters.
