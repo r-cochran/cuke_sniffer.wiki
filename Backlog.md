@@ -1,3 +1,6 @@
+Follow our Trello board to see what we are up to!
+[cuke_sniffer vms](https://trello.com/board/cuke-sniffer/51635ebc2a64e41173017526)
+
 ## Features
 * Custom rules passed and executed.
 * Displaying parameter usage in step definitions. ex. The name Bob is passed 30 times. The name Jim is passed 1 time.
