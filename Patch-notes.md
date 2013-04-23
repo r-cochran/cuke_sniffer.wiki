@@ -1,4 +1,4 @@
-## 0.0.4
+## 0.0.4 (yanked and will be available in next version)
 * Fixed issue where step definitions that are only ever referenced through dynamic string building in nested steps were not being cataloged, resulting in it being a dead step.
 * Fixed issue with multiple spaces between the Given/When/Then/And and the actual content of the step.
 * Made it so that you no longer have to include the .rb to the command line call for OSX or JRuby systems.
