@@ -1,3 +1,10 @@
+## 0.0.5
+* Added a warning level rule around commas in a feature of scenario description
+* Added a fatal level rule around backgrounds that have tags
+* Fixed an issue where nested step definitions were retaining escape characters and were not being properly cataloged.
+* Fixed an issue where the tags on a features first scenario were being dropped.
+* Fixed an issue where a rules message was being appended for each time it fired, adding the tag to the end of the message.
+ 
 ## 0.0.4 (yanked and will be available in next version)
 * Fixed issue where step definitions that are only ever referenced through dynamic string building in nested steps were not being cataloged, resulting in it being a dead step.
 * Fixed issue with multiple spaces between the Given/When/Then/And and the actual content of the step.
