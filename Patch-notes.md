@@ -1,4 +1,5 @@
 ## 0.0.5
+* Added functionality to do fuzzy logic matching of step calls to step definitions. See issue #17 for more details.
 * Added a warning level rule around commas in a feature of scenario description
 * Added a fatal level rule around backgrounds that have tags
 * Fixed an issue where nested step definitions were retaining escape characters and were not being properly cataloged.
