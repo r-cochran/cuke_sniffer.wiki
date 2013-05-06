@@ -1,4 +1,6 @@
 ## 0.0.5
+* Fixed an issue where lines with @ symbols were being mistaken for tags, resulting in several unwanted scenarios being made as well as possible parsing errors.
+* Fixed an issue where the phrase /.*Scenario:/ would set off the parsing of a new Scenario object in a feature. See issue #26.
 * Added functionality to do fuzzy logic matching of step calls to step definitions. See issue #17 for more details.
 * Added a warning level rule around commas in a feature of scenario description
 * Added a fatal level rule around backgrounds that have tags
