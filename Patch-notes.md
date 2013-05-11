@@ -1,4 +1,12 @@
 ## 0.0.5
+* Added parsing and handling of hooks.
+* Included hook data in the xml output.
+* Added a error level rule for a hook without begin/rescue blocks
+* Added a warning level rule for a hook without code
+* Added a information level rule for hooks not in a hooks.rb file
+* Added a error level rule for an Around hook with no call block
+* Added a error level rule for an Around hook without 2 parameters
+* Added a warning level rule for Hooks that are all comments. 
 * Fixed an issue where inline tables were capturing examples tables. See issue #25.
 * Fixed an issue where lines with @ symbols were being mistaken for tags, resulting in several unwanted scenarios being made as well as possible parsing errors. See issue #27.
 * Fixed an issue where the phrase /.*Scenario:/ would set off the parsing of a new Scenario object in a feature. See issue #26.
