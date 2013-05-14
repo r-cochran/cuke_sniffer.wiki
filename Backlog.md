@@ -7,15 +7,11 @@ Follow our Trello board to see what we are up to!
 * Big Visible charts for information delivery. 
 * Color highlighting of sections to reflect its comparison to the acceptance threshold.
 * Display rule set in html
-* Handle tagged/multiple example tables.
 * Alternating highlighting for step definition objects in html output.
 * Hudson/Jenkins plugin to display results and trending (goal state).
-* Handling of hooks. Rules around integrating Before/After hooks. Removing dead hooks. Suggestions of rescue blocks in hooks.
 
 ## Rules
 ###Feature and Scenario
-* Commented tags
-* Comment following a tag
 * Commas in description
 
 ###Feature Only
@@ -27,7 +23,6 @@ Follow our Trello board to see what we are up to!
 * Scenario with the same name as the feature.
 * Number use in step.
 * One word Scenario description.
-* Backgrounds cannot have tags (fatal)
 
 ###Step Definition Only
 * Unused step definition parameters.
