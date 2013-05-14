@@ -1,4 +1,5 @@
 ## 0.0.5
+* Updated tag rules for Scenario and Features to not be as tailored and less spammy in the improvement lists for certain projects.
 * Added parsing and handling of hooks.
 * Included hook data in the xml output.
 * Added a error level rule for a hook without begin/rescue blocks
