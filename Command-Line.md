@@ -1,4 +1,3 @@
-###Command Line
 The preferred way to use cuke_sniffer is through the command line. This page will discuss the different ways to use this gem.
 
 Note for JRuby: Make sure you have your `JRUBY_OPTS=--1.9` 
