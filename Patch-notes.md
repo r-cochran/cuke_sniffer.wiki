@@ -1,3 +1,34 @@
+## 0.0.6
+* Constructor arguments change. 
+
+Previously: 
+    
+`CLI.new(features_location, step_definitions_location, hooks_location)`
+
+  Current:
+    
+`CLI.new(parameters) where parameters is a hash that can have the following key/value pairs`
+	 
+	:project_location
+
+	:features_location
+
+    :step_definitions_location
+
+    :hooks_location
+
+* Added Hook and Scenario information to console output.
+* Change in how rules are executed. No longer during parsing, but after everything has been parsed. Also rules extracted from the classes their evaluated to a collective generic rules evaluator.
+* Html output now includes all rules ran against the project.
+* Html output now includes hook and scenario summary information.
+* Rules information added the xml output.
+* Added messages for reports in which there are no objects in a category.
+* Added messages for reports in which all objects do not have rules triggered.
+* Minimized html output option added.
+	`--out min_html`
+
+* General complexity reduction across asset. 
+
 ## 0.0.5
 * Full rebuild of html to focus more on the data that is valued.
 * Added hooks information to summary and made its own section.
