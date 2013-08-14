@@ -1,4 +1,3 @@
-###Ruby inline
 Remember to require any gem you wish to use.
 
     require 'cuke_sniffer'
