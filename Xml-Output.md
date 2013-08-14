@@ -1,6 +1,3 @@
-XML Output
-----
-
 The xml output follows the same object structure as the classes in this gem.
 
     cuke_sniffer
