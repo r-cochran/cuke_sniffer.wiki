@@ -106,3 +106,4 @@ The xml output follows the same object structure as the classes in this gem.
 					rule
 						phrase
 						score
+		no_catalog
