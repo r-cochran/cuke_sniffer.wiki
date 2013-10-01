@@ -23,6 +23,10 @@ The same is to be said against the different cucumber sections:
 
 If you ever forget there is always the explanation in `-h` and `--help`
 
+You also have the ability to prevent step definitions from being cataloged (You would do this if you do not care about dead steps and the times step_definitions are called). This being turned on will have an impact on the html outputs.
+
+    -nc | --no_catalog
+
 ---
 ## Output
 
@@ -44,4 +48,3 @@ Complex examples:
 
 	cuke_sniffer -s features/step_definitions -o xml step_definitions
 	cuke_sniffer -s features/step_definitions -f features/scenarios/login_screen -hk features/support/ --out html
-
