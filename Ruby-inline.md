@@ -6,14 +6,14 @@ Currently you will create the driving object CLI. If no arguments are supplied C
 
     cuke_sniffer = CukeSniffer::CLI.new
     
-If you wish you target another directory you must pass a hash of arguments to CLI. You can choose to supply all or none of the arguments. If you specify :project_location it will
-
+If you wish to target another directory you must pass a hash of arguments to CLI. You can choose to supply all or none of the arguments. Setting the :no_catalog option will prevent cataloging of step definitions and have impact on the html output/data gathered.
 
     cuke_sniffer = CukeSniffer::CLI.new(
 		{	
 			:features_location => <your_features_folder>, 
 			:step_definitions_location => <your_step_definitions_folder>, 
-			:hooks_location => <your_hooks_directory>
+			:hooks_location => <your_hooks_directory>,
+			:no_catalog => <boolean>
 		})
 
 ---
