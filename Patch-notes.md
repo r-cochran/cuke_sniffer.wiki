@@ -1,3 +1,11 @@
+## 0.0.7
+* Added new phrases to the implementation word rule: tab and database
+* Fixed issue where a universal matched step would mask all dead steps and show all steps with at least one call due to fuzzy matching
+* Dramatic update to html output.
+* Function bar added to html report to expand/collapse all subsections at once
+* Added mute option to CLI to prevent cataloging of step definitions (decrease runtime) by passing :no_catalog => true in the constructor hash
+* Added mute option to command line to prevent cataloging of step definitions (decrease runtime) by passing -nc or --no_catalog
+* Complex example and different outputs added to examples folder.
 ## 0.0.6
 * Constructor arguments change. 
 
