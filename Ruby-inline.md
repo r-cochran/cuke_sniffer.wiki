@@ -44,7 +44,7 @@ Currently rules can only be customized through inline use of cuke_sniffer.
 
 Rules are identified by the RULES hash build up at run time from the rules_config file and are identified by a symbol name for the rule. If you want to do anything to a rule you must first identify this symbol.
 
-Rules have various components and all can be changed with enough knowledge. All rules will have the following keys that can be altered: `:enabled`, `:phrase`, `:score`, `:targets`, and `:reason`. It is best to leave targets and reasons alone at this time.
+Rules have various components and all can be changed with enough knowledge. All rules will have the following keys that can be altered: `:enabled`, `:phrase`, `:score`, `:targets`, and `:reason`. It is best to leave targets alone at this time.
 
 #####Turning off a rule
 If you want to turn off a rule you can either delete the rule from the hash or set its `:enabled` status to false. 
@@ -62,5 +62,12 @@ If you want to turn off a rule you can either delete the rule from the hash or s
 #####Changing a score (stock)
 
     CukeSniffer::RuleConfig::RULES[:asterisk_step][:score] = CukeSniffer::RuleConfig::FATAL
+
+#####Changing a reason
+Sometimes it might be necessary to change the reason for a rule to better suit your particular needs.
+
+Ex: Increasing the number of steps considered too many.
+
+    CukeSniffer::RuleConfig::RULES[:too_many_steps][:reason] = lambda { |object, rule, type| object.steps.count > rule.conditions[10]}
 
 You can also edit your source or use a gem extension to add/use your own rules! If you do let us know so we can consider putting it in the gem!
