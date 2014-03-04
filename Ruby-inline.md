@@ -16,6 +16,14 @@ If you wish to target another directory you must pass a hash of arguments to CLI
 			:no_catalog => <boolean>
 		})
 
+Alternatively, you can choose to supply a :project_location argument; doing so will set :features_location, :step_definitions_location, and :hooks_location to one root folder.
+
+    cuke_sniffer = CukeSniffer::CLI.new(
+		{	
+			:project_location => <your_project_folder>, 
+			:no_catalog => <boolean>
+		})
+
 ---
 ###Output
 
