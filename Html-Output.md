@@ -1,37 +1,24 @@
 Since there is a large amount of information that can be displayed each major section is hidden by default and can be shown/hidden by clicking on the green title bar for that section. Following that pattern, if you want to see more details of an item you can click on its title (see features, step definitions, hooks).
 
-**Default Display**
-![summary](http://i.imgur.com/PssSReL.png)
+Here are links to the generated reports found in the examples folder of the project. 
 
-**Improvement List**
-![improvement_list](http://i.imgur.com/IoLHyB4.png)
+There is a complex project with many issues and some scenarios that mimic those found in the wild. 
 
-**Rules**
-![rules](http://i.imgur.com/4OvqCdl.png)
+[Source] (https://github.com/r-cochran/cuke_sniffer/tree/master/examples/complex_project/features/features)
 
-**Rules (expanded to show details)**
-![rules_expanded](http://i.imgur.com/PhHEZVm.png)
+* [Full Report](http://r-cochran.github.io/cuke_sniffer/complex_example.html)
+* [Min Report](http://r-cochran.github.io/cuke_sniffer/complex_min_example.html)
 
-**Dead Steps**
-![dead_steps](http://i.imgur.com/EuuBQu4.png)
+A simple project that is something naive and found on someone just learning. 
 
-**Dead Steps (expanded to show details)**
-![dead_steps_expanded](http://i.imgur.com/lYBowBo.png)
+[Source] (https://github.com/r-cochran/cuke_sniffer/tree/master/examples/simple_project/features)
 
-**Features**
-![features](http://i.imgur.com/qBxoPCM.png)
+* [Full Report](http://r-cochran.github.io/cuke_sniffer/simple_example.html)
+* [Min Report](http://r-cochran.github.io/cuke_sniffer/simple_min_example.html)
 
-**Features (expanded to show details)**
-![features_expand](http://i.imgur.com/4BesCTx.png)
+And finally an empty project in the off chance that cuke_sniffer is ran against a non Cucumber folder/project.
 
-**Step Definitions**
-![step_definitions](http://i.imgur.com/6IZEoDU.png)
+[Source] (https://github.com/r-cochran/cuke_sniffer/tree/master/examples/empty_project)
 
-**Step Definitions (expanded to show details)**
-![step_definitions_expand](http://i.imgur.com/yHIxVeO.png)
-
-**Hooks**
-![hooks](http://i.imgur.com/yhFNMgj.png)
-
-**Hooks (expanded to show details)**
-![hooks_expand](http://i.imgur.com/CazhIKA.png)
+* [Full Report](http://r-cochran.github.io/cuke_sniffer/empty_example.html)
+* [Min Report](http://r-cochran.github.io/cuke_sniffer/empty_min_example.html)
